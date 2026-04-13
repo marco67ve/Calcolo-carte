@@ -1,7 +1,9 @@
 # CALCARTE.BAS
 
 **Anno:** 1988
+
 **Linguaggio:** QuickBASIC
+
 **Autore:** Marco da Venezia
 
 ---
@@ -32,14 +34,16 @@ Il programma consente sia il **calcolo teorico del numero di risultati**, sia la
 * Mescolamento mazzo con algoritmo **Fisher–Yates**
 * Modalità:
 
-  * **Test** ? solo cronometro (nessuna stampa)
-  * **Stampa** ? output su file `calcarte.ris`
+  * **Test** solo cronometro (nessuna stampa)
+
+  * **Stampa** output su file `calcarte.ris`
+
 * Limite automatico output (max 1000 risultati)
 * Controllo sicurezza stack (QuickBASIC)
 
 ---
 
-## ?? Note tecniche
+## Note tecniche
 
 * Il programma utilizza aritmetica in **DOUBLE precision**
 * I risultati vengono **formattati come interi** per evitare artefatti (es. `2.999999999`)
