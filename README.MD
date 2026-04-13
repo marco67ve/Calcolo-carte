@@ -6,7 +6,7 @@
 
 ---
 
-## ?? Descrizione
+## Descrizione
 
 Programma per il calcolo e la generazione di:
 
@@ -19,7 +19,7 @@ Il programma consente sia il **calcolo teorico del numero di risultati**, sia la
 
 ---
 
-## ?? Funzionalità principali
+## FunzionalitÃ  principali
 
 * Calcolo di:
 
@@ -29,8 +29,8 @@ Il programma consente sia il **calcolo teorico del numero di risultati**, sia la
 
   * combinazioni ? algoritmo **iterativo**
   * permutazioni ? algoritmo **ricorsivo**
-* Mescolamento mazzo con algoritmo **Fisher–Yates**
-* Modalità:
+* Mescolamento mazzo con algoritmo **Fisherâ€“Yates**
+* ModalitÃ :
 
   * **Test** ? solo cronometro (nessuna stampa)
   * **Stampa** ? output su file `calcarte.ris`
@@ -47,7 +47,7 @@ Il programma consente sia il **calcolo teorico del numero di risultati**, sia la
 
 ---
 
-## ?? Prestazioni (storiche)
+## Prestazioni (storiche)
 
 Esempio reale:
 
@@ -57,9 +57,9 @@ Esempio reale:
 
 ---
 
-## ?? Output
+## Output
 
-In modalità stampa, i risultati vengono salvati in:
+In modalitÃ  stampa, i risultati vengono salvati in:
 
 ```
 calcarte.ris
@@ -69,26 +69,26 @@ Ogni riga rappresenta una combinazione o permutazione.
 
 ---
 
-## ?? Limitazioni
+## Limitazioni
 
 * Il numero di risultati cresce molto rapidamente (fattoriali)
-* L’output completo è limitato a 1000 risultati per evitare tempi eccessivi
-* Precisione limitata dall’aritmetica floating point
+* Lâ€™output completo Ã¨ limitato a 1000 risultati per evitare tempi eccessivi
+* Precisione limitata dallâ€™aritmetica floating point
 
 ---
 
-## ??? Contesto storico
+## Contesto storico
 
-Questo programma è stato scritto nel 1988 in ambiente QuickBASIC.
+Questo programma Ã¨ stato scritto nel 1988 in ambiente QuickBASIC.
 
 Rappresenta un esempio di:
 
 * gestione efficiente della memoria
 * uso combinato di algoritmi iterativi e ricorsivi
-* attenzione ai limiti hardware dell’epoca
+* attenzione ai limiti hardware dellâ€™epoca
 
 ---
 
-## ?? Licenza
+## Licenza
 
 Libero utilizzo per scopi didattici e personali.
